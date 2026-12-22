@@ -68,7 +68,7 @@ fie_df = fie_df.rename(columns={"season": "fie_season"})
 common_keys = ["id", "fie_season", "category", "weapon", "gender"]
 
 fie_df = fie_df[common_keys + ["name", "country", "fie_score", "fie_rank"]].copy()
-fie_df = fie_df.rename(columns={"fie_rank": "fie_rank_common"})
+# fie_df = fie_df.rename(columns={"fie_rank": "fie_rank_common"})
 fie_df["region"] = fie_df["country"].apply(get_region)
 pagerank_df = pagerank_df[common_keys + ["pagerank_score", "pagerank_rank"]].copy()
 trueskill_df = trueskill_df[common_keys + ["ts_score_3sigma", "ts_rank_3sigma"]].copy()
@@ -86,6 +86,10 @@ merged["pagerank_rank_common"] = (
 merged["ts_rank_3sigma_common"] = (
     merged.groupby(["fie_season", "category", "weapon", "gender"])["ts_score_3sigma"]
     .rank(method="min", ascending=False)
+)
+merged["fie_rank_common"] = (
+    merged.groupby(["fie_season", "category", "weapon", "gender"])["fie_rank"]
+    .rank(method="min", ascending=True)
 )
 
 merged["pr_rank_diff_common"] = merged["fie_rank_common"] - merged["pagerank_rank_common"]

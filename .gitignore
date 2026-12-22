@@ -22,3 +22,5 @@ tournaments/tournament_pages/
 
 # local output files
 output/
+
+data_analysis/*.csv
