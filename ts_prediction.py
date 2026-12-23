@@ -1,5 +1,7 @@
 # does season X TrueSkill better predict season X+1 bout outcomes than FIE? and which of 4 ts models
 
+# ------------------ THIS IS OLD AND NO LONGER IN USE -----------------------------------------------
+
 import pandas as pd
 
 trueskill_df = pd.read_csv('data_analysis/all_trueskill_rankings.csv')

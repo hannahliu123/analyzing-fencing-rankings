@@ -1,5 +1,7 @@
 # does season X PageRank better predict season X+1 bout outcomes than FIE?
 
+# ------------------ THIS IS OLD AND NO LONGER IN USE -----------------------------------------------S
+
 import pandas as pd
 
 pagerank_df = pd.read_csv('data_analysis/all_pagerank_rankings.csv')
