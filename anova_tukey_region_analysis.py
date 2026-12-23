@@ -36,7 +36,14 @@ def run_anova_and_tukey(data, target_col, title):
     # ANOVA via OLS
     model = ols(f"{target_col} ~ C(region)", data=data).fit()   # target_col (rank diff) is response variable and region is categorical independent variable
     anova_table = sm.stats.anova_lm(model, typ=2)   # Type II Sum of Squares
+
+    # add eta-squared (same as R^2 in regression model 1)
+    ss_between = anova_table.loc["C(region)", "sum_sq"]
+    ss_within = anova_table.loc["Residual", "sum_sq"]
+    eta_squared = ss_between / (ss_between + ss_within)
+
     log.append("\nANOVA table:")
+    log.append(f"Eta-squared: {eta_squared:.4f}")
     log.append(anova_table.to_string())
     '''
     How to Interpret Output:
