@@ -1,8 +1,7 @@
 import pandas as pd
 from scipy.stats import binomtest
 
-models = ["fie", "pr", "ts"]
-correct_cols = [f"{model}_correct" for model in models]     # contans True, False, or missing values
+correct_cols = ["fie_correct", "pr_correct", "ts_correct"]      # contans True, False, or missing values
 data = pd.read_csv("data_analysis/prediction_data.csv", dtype={col: "boolean" for col in correct_cols})
 common = data.dropna(subset=correct_cols)   # some model can't make a prediction
 
