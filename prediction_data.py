@@ -5,6 +5,18 @@ fie_df = pd.read_csv("data_analysis/all_fie_rankings.csv")
 pr_df = pd.read_csv("data_analysis/all_pagerank_rankings.csv")
 ts_df = pd.read_csv("data_analysis/all_trueskill_rankings.csv")
 
+groups = ["season", "weapon", "gender", "category"]
+
+pr_df["pagerank_rank"] = (
+    pr_df.groupby(groups)["pagerank_score"]
+    .rank(method="min", ascending=False)
+)
+
+ts_df["ts_rank_3sigma"] = (
+    ts_df.groupby(groups)["ts_score_3sigma"]
+    .rank(method="min", ascending=False)
+)
+
 divisions = [
     ("Foil", "Womens", "Jun_25_2026", "all_womens_foil"),
     ("Epee", "Womens", "Jun_27_2026", "all_womens_epee"),
