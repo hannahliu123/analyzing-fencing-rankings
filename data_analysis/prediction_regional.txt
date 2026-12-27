@@ -1,6 +1,12 @@
 Excluded bouts: 343
 Analyzed bouts: 97,409
 
+=== WITHIN VS CROSS-REGION ===
+               bouts  fie_acc  pr_acc  ts_acc  pr_diff  ts_diff
+matchup_type                                                   
+Cross-region   50410   65.618  67.116  68.423    1.498    2.805
+Within-region  46999   67.961  67.938  68.984   -0.023    1.023
+
 === REGIONAL MATCHUPS ===
                                           bouts  fie_acc  pr_acc  ts_acc  pr_diff  ts_diff
 matchup                                                                                   

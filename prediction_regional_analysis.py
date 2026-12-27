@@ -53,6 +53,12 @@ print(f"Analyzed bouts: {len(data):,}")
 log.append(f"Excluded bouts: {before - len(data)}")
 log.append(f"Analyzed bouts: {len(data):,}")
 
+data["matchup_type"] = "Cross-region"
+data.loc[
+    data["fencer_region"] == data["opp_region"],
+    "matchup_type"
+] = "Within-region"
+
 data["matchup"] = data.apply(       # matchup labels
     lambda row: " vs ".join(sorted([
         row["fencer_region"], row["opp_region"]
@@ -82,6 +88,11 @@ def summarize(group_cols):
     summary[acc_cols] *= 100
 
     return summary.round(3)
+
+print("\n=== WITHIN VS CROSS-REGION ===")
+print(summarize(["matchup_type"]))
+log.append("\n=== WITHIN VS CROSS-REGION ===")
+log.append(str(summarize(["matchup_type"])))
 
 print("\n=== REGIONAL MATCHUPS ===")
 print(summarize(["matchup"]))
