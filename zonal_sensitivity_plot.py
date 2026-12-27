@@ -67,8 +67,8 @@ def make_line_graph(ax, gender, model, model_rank):
     gender_label = "Men's" if gender == "Mens" else "Women's"
 
     ax.set_title(
-        f"{gender_label} Sabre — {model}",
-        fontsize=16,
+        f"Senior {gender_label} Sabre ({model})",
+        fontsize=19,
         fontweight="bold"
     )
 
@@ -78,7 +78,7 @@ def make_line_graph(ax, gender, model, model_rank):
     if (gender == "Mens"): ax.set_ylim(-120, 20)
     else: ax.set_ylim(-80, 20)
 
-    ax.tick_params(axis="both", labelsize=12)
+    ax.tick_params(axis="both", labelsize=15)
     ax.grid(axis="y", alpha=0.3)
 
 
@@ -95,9 +95,9 @@ make_line_graph(axes[1, 1], "Womens", "TrueSkill", "ts_rank_mid")
 
 # Axis labels
 for ax in axes[1, :]:
-    ax.set_xlabel("Zonal Points Retained", fontsize=14)
+    ax.set_xlabel("Zonal Points Retained", fontsize=17)
 for ax in axes[:, 0]:
-    ax.set_ylabel("Regional Gap Relative to Europe", fontsize=14)
+    ax.set_ylabel("Regional Gap Relative to Europe", fontsize=17)
 
 # Shared legend
 handles, labels = axes[0, 0].get_legend_handles_labels()
@@ -105,8 +105,9 @@ handles, labels = axes[0, 0].get_legend_handles_labels()
 fig.legend(
     handles, labels,
     loc="lower center",
+    bbox_to_anchor=(0.5, 0.01),
     ncol=4,
-    fontsize=12
+    fontsize=16
 )
 
 plt.tight_layout(rect=[0, 0.06, 1, 1])
