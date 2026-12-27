@@ -79,6 +79,8 @@ merged = (
     .merge(trueskill_df, on=common_keys, how="inner")
 )
 
+merged = merged[merged["id"] != 61541].copy()       # remove vivian lu duplicate
+
 merged["pagerank_rank_common"] = (
     merged.groupby(["fie_season", "category", "weapon", "gender"])["pagerank_score"]
     .rank(method="min", ascending=False)

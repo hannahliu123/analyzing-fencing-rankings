@@ -161,8 +161,7 @@ summary.to_csv(OUTPUT / "participation_summary.csv", index=False)
 for metric, label in METRICS.items():
     print(f"\n=== {label.upper()} BY REGION ===")
     table = summary[summary["metric"] == metric].drop(columns="metric")
-    print(table.round(2).to_string(index=False))
+    print(table.round(3).to_string(index=False))
 
 plot_participation(data)
-print("\nSaved participation_data.csv, participation_summary.csv, "
-        "and participation_boxplots.png under data_analysis/.")
+print("\nSaved participation_data.csv, participation_summary.csv, and participation_boxplots.png under data_analysis/.")

@@ -39,7 +39,7 @@ spearman_df = spearman_df.sort_values(
     ['weapon', 'gender', 'category', 'fie_season']
 )
 spearman_df.to_csv('data_analysis/merged_spearman_comparisions.csv', index=False)
-print(f"Saved {len(spearman_df)} merged Spearman results")
+print(f"Saved {len(spearman_df)} merged Spearman results to data_analysis/merged_spearman_comparisions.csv")
 
 
 # Interpret Spearman Correlation Results (mean, min, max summary statistics)
@@ -136,7 +136,7 @@ ax.text(
 ax.grid(axis='y', alpha=0.3)
 plt.tight_layout()
 plt.savefig('data_analysis/merged_pr_spearman_by_season.png', dpi=300, bbox_inches='tight')
-
+print("Saved data_analysis/merged_pr_spearman_by_season.png")
 
 # TrueSkill vs FIE Line Graph
 fig, ax = plt.subplots(figsize=(11, 6)) # width, height
@@ -171,3 +171,4 @@ ax.text(
 ax.grid(axis='y', alpha=0.3)
 plt.tight_layout()
 plt.savefig('data_analysis/merged_ts_spearman_by_season.png', dpi=300, bbox_inches='tight')
+print("Saved data_analysis/merged_ts_spearman_by_season.png")
