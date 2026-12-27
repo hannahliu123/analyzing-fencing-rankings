@@ -1,0 +1,92 @@
+
+================================================================================
+Mens Sabre - PageRank vs FIE
+================================================================================
+
+Region summary:
+            region  count       mean        std
+Africa/Middle East     67 -47.164179 158.887572
+          Americas     97 -60.989691 140.410892
+              Asia    204 -17.661765 114.354596
+            Europe    376  42.654255  81.011621
+
+Welch's ANOVA:
+p-value: 1.406943e-16
+
+Games-Howell post-hoc test:
+            group1   group2  meandiff        p-adj    lower    upper  reject
+Africa/Middle East Americas  -13.8255 9.396683e-01 -76.5041  48.8531   False
+Africa/Middle East     Asia   29.5024 4.995603e-01 -25.4681  84.4730   False
+Africa/Middle East   Europe   89.8184 1.351338e-04  37.6006 142.0363    True
+          Americas     Asia   43.3279 4.353300e-02   0.8733  85.7826    True
+          Americas   Europe  103.6439 1.304675e-09  64.9039 142.3840    True
+              Asia   Europe   60.3160 6.510373e-10  36.9914  83.6407    True
+
+================================================================================
+Mens Sabre - TrueSkill vs FIE
+================================================================================
+
+Region summary:
+            region  count       mean        std
+Africa/Middle East     67 -51.656716 186.297380
+          Americas     97 -52.381443 170.863947
+              Asia    204 -24.431373 114.513665
+            Europe    376  35.680851  85.811634
+
+Welch's ANOVA:
+p-value: 1.041001e-12
+
+Games-Howell post-hoc test:
+            group1   group2  meandiff        p-adj    lower    upper  reject
+Africa/Middle East Americas   -0.7247 9.999941e-01 -75.1767  73.7273   False
+Africa/Middle East     Asia   27.2253 6.732331e-01 -36.0421  90.4928   False
+Africa/Middle East   Europe   87.3376 1.880603e-03  26.3378 148.3373    True
+          Americas     Asia   27.9501 4.629706e-01 -21.7502  77.6503   False
+          Americas   Europe   88.0623 1.835568e-05  41.3470 134.7776    True
+              Asia   Europe   60.1122 1.222705e-09  36.4649  83.7596    True
+
+================================================================================
+Womens Sabre - PageRank vs FIE
+================================================================================
+
+Region summary:
+            region  count       mean        std
+Africa/Middle East     43 -16.720930 107.828640
+          Americas     97 -27.876289  78.510782
+              Asia    141   1.971631  59.523698
+            Europe    249  23.281124  45.705594
+
+Welch's ANOVA:
+p-value: 9.447779e-09
+
+Games-Howell post-hoc test:
+            group1   group2  meandiff        p-adj    lower   upper  reject
+Africa/Middle East Americas  -11.1554 9.283912e-01 -59.3891 37.0784   False
+Africa/Middle East     Asia   18.6926 6.987980e-01 -26.9923 64.3774   False
+Africa/Middle East   Europe   40.0021 9.255408e-02  -4.5538 84.5580   False
+          Americas     Asia   29.8479 9.714551e-03   5.4135 54.2824    True
+          Americas   Europe   51.1574 1.064664e-07  29.0654 73.2494    True
+              Asia   Europe   21.3095 1.633944e-03   6.3289 36.2900    True
+
+================================================================================
+Womens Sabre - TrueSkill vs FIE
+================================================================================
+
+Region summary:
+            region  count       mean        std
+Africa/Middle East     43 -40.372093 133.902776
+          Americas     97 -31.649485  83.935372
+              Asia    141   3.581560  66.228733
+            Europe    249  16.871486  56.449874
+
+Welch's ANOVA:
+p-value: 1.233685e-06
+
+Games-Howell post-hoc test:
+            group1   group2  meandiff    p-adj    lower    upper  reject
+Africa/Middle East Americas    8.7226 0.979026 -49.8315  67.2767   False
+Africa/Middle East     Asia   43.9537 0.175335 -12.3649 100.2722   False
+Africa/Middle East   Europe   57.2436 0.040068   1.9212 112.5659    True
+          Americas     Asia   35.2310 0.003775   8.8102  61.6519    True
+          Americas   Europe   48.5210 0.000004  24.4690  72.5729    True
+              Asia   Europe   13.2899 0.188568  -3.8458  30.4256   False
