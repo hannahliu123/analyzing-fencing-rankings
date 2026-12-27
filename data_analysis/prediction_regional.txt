@@ -1,0 +1,40 @@
+Excluded bouts: 343
+Analyzed bouts: 97,409
+
+=== REGIONAL MATCHUPS ===
+                                          bouts  fie_acc  pr_acc  ts_acc  pr_diff  ts_diff
+matchup                                                                                   
+Africa/Middle East vs Africa/Middle East    973   68.037  71.223  73.073    3.186    5.036
+Africa/Middle East vs Americas             1531   65.578  68.452  70.150    2.874    4.572
+Africa/Middle East vs Asia                 2837   67.889  70.321  71.554    2.432    3.666
+Africa/Middle East vs Europe               6476   63.990  69.287  70.630    5.296    6.640
+Americas vs Americas                       3753   69.651  71.436  71.783    1.785    2.132
+Americas vs Asia                           5138   64.480  66.563  68.003    2.083    3.523
+Americas vs Europe                        13134   65.951  67.238  68.791    1.287    2.840
+Asia vs Asia                               6655   67.528  67.784  68.625    0.255    1.097
+Asia vs Europe                            21294   65.882  65.990  67.085    0.108    1.202
+Europe vs Europe                          35618   67.862  67.508  68.645   -0.354    0.783
+
+=== REGIONAL MATCHUPS BY GENDER ===
+                                                 bouts  fie_acc  pr_acc  ts_acc  pr_diff  ts_diff
+gender matchup                                                                                   
+Mens   Africa/Middle East vs Africa/Middle East    689   67.925  71.843  73.585    3.919    5.660
+       Africa/Middle East vs Americas             1027   66.699  66.602  68.549   -0.097    1.850
+       Africa/Middle East vs Asia                 2104   68.441  70.010  70.675    1.568    2.234
+       Africa/Middle East vs Europe               4494   64.530  68.113  69.470    3.583    4.940
+       Americas vs Americas                       2037   68.974  70.790  71.232    1.816    2.258
+       Americas vs Asia                           2771   65.861  66.943  68.964    1.083    3.104
+       Americas vs Europe                         6792   65.592  66.755  68.051    1.163    2.459
+       Asia vs Asia                               3687   67.155  67.535  68.375    0.380    1.221
+       Asia vs Europe                            11385   65.419  65.815  66.763    0.395    1.344
+       Europe vs Europe                          19064   67.845  67.578  68.517   -0.268    0.671
+Womens Africa/Middle East vs Africa/Middle East    284   68.310  69.718  71.831    1.408    3.521
+       Africa/Middle East vs Americas              504   63.294  72.222  73.413    8.929   10.119
+       Africa/Middle East vs Asia                  733   66.303  71.214  74.079    4.911    7.776
+       Africa/Middle East vs Europe               1982   62.765  71.948  73.259    9.183   10.494
+       Americas vs Americas                       1716   70.455  72.203  72.436    1.748    1.981
+       Americas vs Asia                           2367   62.864  66.117  66.878    3.253    4.014
+       Americas vs Europe                         6342   66.336  67.755  69.584    1.419    3.248
+       Asia vs Asia                               2968   67.992  68.093  68.935    0.101    0.943
+       Asia vs Europe                             9909   66.414  66.192  67.454   -0.222    1.039
+       Europe vs Europe                          16554   67.881  67.428  68.793   -0.453    0.912
