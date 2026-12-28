@@ -1,0 +1,224 @@
+
+========= Mens =========
+Before centering: 0.9685196795606984
+After centering: 0.010276436271840127
+
+=== Mens | pr_rank_diff_common ===
+
+M1 | R² = 0.1255
+                                                                 coef  std_err   p_value  ci_lower  ci_upper
+Intercept                                                       44.21    4.235 1.645e-25     35.91     52.51
+C(region, Treatment(reference='Europe'))[T.Africa/Middle East] -90.54    20.31 8.325e-06    -130.4    -50.72
+C(region, Treatment(reference='Europe'))[T.Americas]           -105.4    15.15 3.398e-12    -135.1    -75.73
+C(region, Treatment(reference='Europe'))[T.Asia]               -61.34    9.172 2.261e-11    -79.32    -43.37
+
+M2 | R² = 0.1303
+                                                                 coef  std_err   p_value  ci_lower  ci_upper
+Intercept                                                        35.6    6.042 3.832e-09     23.75     47.44
+C(region, Treatment(reference='Europe'))[T.Africa/Middle East] -88.61    20.27 1.234e-05    -128.3    -48.88
+C(region, Treatment(reference='Europe'))[T.Americas]           -103.3    14.93 4.601e-12    -132.6    -74.04
+C(region, Treatment(reference='Europe'))[T.Asia]               -59.53    9.064 5.091e-11     -77.3    -41.77
+log_tournaments                                                 10.06    4.046    0.0129     2.131     17.99
+
+M3 | R² = 0.1323
+                                                                 coef  std_err   p_value  ci_lower  ci_upper
+Intercept                                                       12.43    12.27    0.3111    -11.62     36.47
+C(region, Treatment(reference='Europe'))[T.Africa/Middle East] -86.97    20.28 1.805e-05    -126.7    -47.21
+C(region, Treatment(reference='Europe'))[T.Americas]           -102.4    14.88 5.889e-12    -131.6    -73.24
+C(region, Treatment(reference='Europe'))[T.Asia]               -59.14    9.033 5.892e-11    -76.84    -41.43
+log_bouts                                                       11.41    3.812  0.002761     3.938     18.88
+
+M4 | R² = 0.2431
+                                                                 coef  std_err   p_value  ci_lower  ci_upper
+Intercept                                                       26.06    6.028 1.543e-05     14.24     37.87
+C(region, Treatment(reference='Europe'))[T.Africa/Middle East] -104.8    17.83 4.074e-09    -139.8    -69.91
+C(region, Treatment(reference='Europe'))[T.Americas]           -98.18    13.25 1.273e-13    -124.2    -72.21
+C(region, Treatment(reference='Europe'))[T.Asia]               -55.34    8.697 1.973e-10    -72.39     -38.3
+fie_rank_scaled                                                 17.22    1.567  4.28e-28     14.15     20.29
+I(fie_rank_scaled ** 2)                                         3.543   0.7236 9.744e-07     2.125     4.962
+
+M5 | R² = 0.4312
+                                                                  coef  std_err   p_value  ci_lower  ci_upper
+Intercept                                                       -43.68    8.615 3.979e-07    -60.56    -26.79
+C(region, Treatment(reference='Europe'))[T.Africa/Middle East]  -82.61    13.11 2.911e-10    -108.3    -56.92
+C(region, Treatment(reference='Europe'))[T.Americas]             -60.3    10.67 1.582e-08     -81.2    -39.39
+C(region, Treatment(reference='Europe'))[T.Asia]                -27.56     8.04 0.0006079    -43.32     -11.8
+fie_rank_scaled                                                   44.3    2.979 5.058e-50     38.47     50.14
+I(fie_rank_scaled ** 2)                                        -0.6497   0.6829    0.3414    -1.988    0.6887
+log_tournaments                                                   98.6    7.948 2.437e-35     83.03     114.2
+
+M6 | R² = 0.4958
+                                                                  coef  std_err   p_value  ci_lower  ci_upper
+Intercept                                                       -276.8    21.66 2.274e-37    -319.2    -234.3
+C(region, Treatment(reference='Europe'))[T.Africa/Middle East]   -68.9    12.54 3.876e-08    -93.47    -44.33
+C(region, Treatment(reference='Europe'))[T.Americas]             -47.3    10.03 2.387e-06    -66.95    -27.65
+C(region, Treatment(reference='Europe'))[T.Asia]                -20.86    7.713  0.006851    -35.97    -5.739
+fie_rank_scaled                                                  51.49    3.099 5.476e-62     45.42     57.56
+I(fie_rank_scaled ** 2)                                        -0.3645   0.6958    0.6003    -1.728    0.9992
+log_bouts                                                        113.1    7.552 9.877e-51     98.33     127.9
+
+=== Mens | ts_rank_diff_common ===
+
+M1 | R² = 0.0905
+                                                                 coef  std_err   p_value  ci_lower  ci_upper
+Intercept                                                       37.42    4.492 8.122e-17     28.61     46.22
+C(region, Treatment(reference='Europe'))[T.Africa/Middle East] -88.03    23.68 0.0002018    -134.4    -41.61
+C(region, Treatment(reference='Europe'))[T.Americas]           -89.51    18.23 9.113e-07    -125.2    -53.78
+C(region, Treatment(reference='Europe'))[T.Asia]               -61.12    9.299 4.933e-11    -79.35     -42.9
+
+M2 | R² = 0.0912
+                                                                 coef  std_err   p_value  ci_lower  ci_upper
+Intercept                                                       33.85      6.6 2.903e-07     20.92     46.79
+C(region, Treatment(reference='Europe'))[T.Africa/Middle East] -87.23    23.62 0.0002215    -133.5    -40.94
+C(region, Treatment(reference='Europe'))[T.Americas]           -88.64    18.07 9.371e-07    -124.1    -53.22
+C(region, Treatment(reference='Europe'))[T.Asia]               -60.37    9.246 6.579e-11    -78.49    -42.25
+log_tournaments                                                 4.165    4.427    0.3468    -4.511     12.84
+
+M3 | R² = 0.0930
+                                                                 coef  std_err   p_value  ci_lower  ci_upper
+Intercept                                                       16.91    14.13    0.2315    -10.79      44.6
+C(region, Treatment(reference='Europe'))[T.Africa/Middle East] -85.73    23.64 0.0002874    -132.1    -39.39
+C(region, Treatment(reference='Europe'))[T.Americas]           -87.56    18.04 1.215e-06    -122.9     -52.2
+C(region, Treatment(reference='Europe'))[T.Asia]                -59.7    9.232 1.001e-10    -77.79     -41.6
+log_bouts                                                       7.363    4.349   0.09049    -1.162     15.89
+
+M4 | R² = 0.1791
+                                                                 coef  std_err   p_value  ci_lower  ci_upper
+Intercept                                                       22.86    6.452 0.0003958     10.21     35.51
+C(region, Treatment(reference='Europe'))[T.Africa/Middle East]   -100     21.8 4.458e-06    -142.8    -57.32
+C(region, Treatment(reference='Europe'))[T.Americas]           -82.18    16.53 6.653e-07    -114.6    -49.78
+C(region, Treatment(reference='Europe'))[T.Asia]               -55.33    9.085 1.129e-09    -73.14    -37.52
+fie_rank_scaled                                                 16.52    1.842 3.117e-19      12.9     20.13
+I(fie_rank_scaled ** 2)                                         2.754   0.8668  0.001489     1.055     4.453
+
+M5 | R² = 0.2933
+                                                                 coef  std_err   p_value  ci_lower  ci_upper
+Intercept                                                      -35.77    10.26 0.0004899    -55.88    -15.66
+C(region, Treatment(reference='Europe'))[T.Africa/Middle East] -81.35    17.94 5.752e-06    -116.5    -46.19
+C(region, Treatment(reference='Europe'))[T.Americas]           -50.33     14.7 0.0006191    -79.15    -21.51
+C(region, Treatment(reference='Europe'))[T.Asia]               -31.97    9.015 0.0003909    -49.64     -14.3
+fie_rank_scaled                                                 39.29    3.643 3.977e-27     32.15     46.43
+I(fie_rank_scaled ** 2)                                        -0.772   0.8772    0.3788    -2.491    0.9473
+log_tournaments                                                 82.91    9.699 1.252e-17      63.9     101.9
+
+M6 | R² = 0.3499
+                                                                  coef  std_err   p_value  ci_lower  ci_upper
+Intercept                                                       -245.8    25.94  2.65e-21    -296.7      -195
+C(region, Treatment(reference='Europe'))[T.Africa/Middle East]  -68.15    17.06 6.449e-05    -101.6    -34.72
+C(region, Treatment(reference='Europe'))[T.Americas]            -37.04    14.05  0.008374    -64.57    -9.506
+C(region, Treatment(reference='Europe'))[T.Asia]                -24.73    8.638  0.004198    -41.66    -7.799
+fie_rank_scaled                                                  46.93    3.667  1.69e-37     39.74     54.11
+I(fie_rank_scaled ** 2)                                        -0.7137   0.8627    0.4081    -2.405    0.9771
+log_bouts                                                        100.4    9.055 1.469e-28     82.63     118.1
+
+========= Womens =========
+Before centering: 0.9683646665362368
+After centering: -0.0016557055395938019
+
+=== Womens | pr_rank_diff_common ===
+
+M1 | R² = 0.0910
+                                                                 coef  std_err   p_value  ci_lower  ci_upper
+Intercept                                                       23.28    2.902 1.044e-15     17.59     28.97
+C(region, Treatment(reference='Europe'))[T.Africa/Middle East]    -40    16.89   0.01786     -73.1    -6.899
+C(region, Treatment(reference='Europe'))[T.Americas]           -51.16    8.522 1.941e-09    -67.86    -34.45
+C(region, Treatment(reference='Europe'))[T.Asia]               -21.31    5.808 0.0002434    -32.69    -9.926
+
+M2 | R² = 0.0914
+                                                                 coef  std_err   p_value  ci_lower  ci_upper
+Intercept                                                       21.71    4.483 1.277e-06     12.93      30.5
+C(region, Treatment(reference='Europe'))[T.Africa/Middle East] -39.01     17.6   0.02667     -73.5    -4.513
+C(region, Treatment(reference='Europe'))[T.Americas]            -50.5    8.562 3.672e-09    -67.28    -33.72
+C(region, Treatment(reference='Europe'))[T.Asia]               -21.18    5.767 0.0002407    -32.48    -9.873
+log_tournaments                                                 1.585    2.829    0.5753     -3.96      7.13
+
+M3 | R² = 0.0919
+                                                                 coef  std_err   p_value  ci_lower  ci_upper
+Intercept                                                       16.79    8.793   0.05628   -0.4496     34.02
+C(region, Treatment(reference='Europe'))[T.Africa/Middle East] -38.36    17.69   0.03009    -73.03    -3.695
+C(region, Treatment(reference='Europe'))[T.Americas]           -50.13    8.553 4.612e-09    -66.89    -33.36
+C(region, Treatment(reference='Europe'))[T.Asia]               -21.09    5.753 0.0002468    -32.36    -9.812
+log_bouts                                                       2.246    2.643    0.3956    -2.935     7.427
+
+M4 | R² = 0.2537
+                                                                 coef  std_err   p_value  ci_lower  ci_upper
+Intercept                                                       15.98    4.357 0.0002441     7.443     24.52
+C(region, Treatment(reference='Europe'))[T.Africa/Middle East] -71.69    14.27 5.016e-07    -99.65    -43.73
+C(region, Treatment(reference='Europe'))[T.Americas]           -57.32    7.508 2.274e-14    -72.04     -42.6
+C(region, Treatment(reference='Europe'))[T.Asia]               -22.16    5.685 9.673e-05     -33.3    -11.02
+fie_rank_scaled                                                 17.07    1.706 1.391e-23     13.73     20.42
+I(fie_rank_scaled ** 2)                                         4.809   0.9775 8.684e-07     2.893     6.724
+
+M5 | R² = 0.4630
+                                                                 coef  std_err   p_value  ci_lower  ci_upper
+Intercept                                                      -30.44     6.12 6.553e-07    -42.44    -18.45
+C(region, Treatment(reference='Europe'))[T.Africa/Middle East] -57.78    11.34 3.452e-07    -79.99    -35.56
+C(region, Treatment(reference='Europe'))[T.Americas]           -40.23    6.231 1.077e-10    -52.44    -28.01
+C(region, Treatment(reference='Europe'))[T.Asia]               -16.43    4.909 0.0008157    -26.05    -6.811
+fie_rank_scaled                                                 41.72    2.843 9.123e-49     36.15      47.3
+I(fie_rank_scaled ** 2)                                        0.9991   0.8159    0.2207      -0.6     2.598
+log_tournaments                                                 58.96    4.847 4.708e-34     49.46     68.46
+
+M6 | R² = 0.5150
+                                                                 coef  std_err   p_value  ci_lower  ci_upper
+Intercept                                                        -159    15.72 4.916e-24    -189.8    -128.1
+C(region, Treatment(reference='Europe'))[T.Africa/Middle East] -55.55    10.61  1.64e-07    -76.34    -34.76
+C(region, Treatment(reference='Europe'))[T.Americas]           -36.78     5.98 7.724e-10     -48.5    -25.06
+C(region, Treatment(reference='Europe'))[T.Asia]                -15.2    4.745  0.001362     -24.5    -5.897
+fie_rank_scaled                                                 46.23    3.124 1.531e-49     40.11     52.35
+I(fie_rank_scaled ** 2)                                         1.926   0.8097   0.01737    0.3391     3.513
+log_bouts                                                       64.17    5.185 3.542e-35     54.01     74.34
+
+=== Womens | ts_rank_diff_common ===
+
+M1 | R² = 0.0781
+                                                                 coef  std_err   p_value  ci_lower  ci_upper
+Intercept                                                       16.87    3.585 2.518e-06     9.846      23.9
+C(region, Treatment(reference='Europe'))[T.Africa/Middle East] -57.24    20.97  0.006338    -98.34    -16.14
+C(region, Treatment(reference='Europe'))[T.Americas]           -48.52    9.286 1.742e-07    -66.72    -30.32
+C(region, Treatment(reference='Europe'))[T.Asia]               -13.29    6.647   0.04556    -26.32   -0.2625
+
+M2 | R² = 0.0810
+                                                                 coef  std_err   p_value  ci_lower  ci_upper
+Intercept                                                       21.88    5.782 0.0001542     10.55     33.21
+C(region, Treatment(reference='Europe'))[T.Africa/Middle East] -60.42    21.46  0.004876    -102.5    -18.35
+C(region, Treatment(reference='Europe'))[T.Americas]           -50.62    9.484 9.425e-08    -69.21    -32.03
+C(region, Treatment(reference='Europe'))[T.Asia]               -13.72    6.668   0.03968    -26.78   -0.6475
+log_tournaments                                                -5.065    3.335    0.1288     -11.6     1.472
+
+M3 | R² = 0.0786
+                                                                 coef  std_err  p_value  ci_lower  ci_upper
+Intercept                                                       22.85    11.66  0.05004 -0.003569     45.71
+C(region, Treatment(reference='Europe'))[T.Africa/Middle East] -58.75    21.72 0.006817    -101.3    -16.19
+C(region, Treatment(reference='Europe'))[T.Americas]           -49.47    9.523 2.05e-07    -68.13     -30.8
+C(region, Treatment(reference='Europe'))[T.Asia]               -13.49     6.67  0.04306    -26.57   -0.4211
+log_bouts                                                      -2.067    3.344   0.5365    -8.622     4.488
+
+M4 | R² = 0.1789
+                                                                 coef  std_err   p_value  ci_lower  ci_upper
+Intercept                                                       12.67    5.109   0.01317     2.653     22.68
+C(region, Treatment(reference='Europe'))[T.Africa/Middle East] -84.19    19.22 1.182e-05    -121.9    -46.53
+C(region, Treatment(reference='Europe'))[T.Americas]           -54.09    8.777 7.148e-10    -71.29    -36.89
+C(region, Treatment(reference='Europe'))[T.Asia]               -13.85    6.661   0.03754    -26.91   -0.7983
+fie_rank_scaled                                                 15.94    2.213 5.928e-13      11.6     20.28
+I(fie_rank_scaled ** 2)                                         3.239    1.217   0.00776    0.8545     5.623
+
+M5 | R² = 0.2503
+                                                                 coef  std_err   p_value  ci_lower  ci_upper
+Intercept                                                      -18.65    7.973   0.01932    -34.28    -3.024
+C(region, Treatment(reference='Europe'))[T.Africa/Middle East]  -74.8    17.32 1.564e-05    -108.7    -40.86
+C(region, Treatment(reference='Europe'))[T.Americas]           -42.56    8.256 2.538e-07    -58.74    -26.38
+C(region, Treatment(reference='Europe'))[T.Asia]               -9.988    6.478    0.1231    -22.69     2.709
+fie_rank_scaled                                                 32.57    3.744 3.389e-18     25.23      39.9
+I(fie_rank_scaled ** 2)                                        0.6692    1.167    0.5663    -1.618     2.956
+log_tournaments                                                 39.77    6.242 1.859e-10     27.54     52.01
+
+M6 | R² = 0.2969
+                                                                 coef  std_err   p_value  ci_lower  ci_upper
+Intercept                                                      -123.1     17.3 1.114e-12      -157    -89.22
+C(region, Treatment(reference='Europe'))[T.Africa/Middle East] -71.66    16.53 1.458e-05    -104.1    -39.26
+C(region, Treatment(reference='Europe'))[T.Americas]           -38.14     7.85 1.181e-06    -53.53    -22.76
+C(region, Treatment(reference='Europe'))[T.Asia]               -8.447    6.315     0.181    -20.82      3.93
+fie_rank_scaled                                                 38.57    3.651 4.349e-26     31.42     45.73
+I(fie_rank_scaled ** 2)                                         1.001    1.153    0.3851    -1.258     3.261
+log_bouts                                                       49.82    5.632 9.104e-19     38.78     60.85

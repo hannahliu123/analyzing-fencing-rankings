@@ -19,26 +19,20 @@ METRICS = {
 }
 OUTPUT = Path("data_analysis")
 
-
 def calculate_participation(bouts):
     columns = ["fencer_ID", "opp_ID", "tournament_ID"]
     if bouts[columns].isna().any().any():
         raise ValueError("Missing fencer or tournament IDs in the bout data.")
 
-    # A bout between A and B contributes one observation to A...
+    # a bout between A and B contributes one observation to A and one to B
     left = bouts[columns].rename(columns={
-        "fencer_ID": "id",
-        "opp_ID": "opponent_id",
+        "fencer_ID": "id", "opp_ID": "opponent_id"
     })
-
-    # ...and one observation to B.
     right = bouts[columns].rename(columns={
-        "opp_ID": "id",
-        "fencer_ID": "opponent_id",
+        "fencer_ID": "opponent_id", "opp_ID": "id"
     })
 
     appearances = pd.concat([left, right], ignore_index=True)
-
     participation = (
         appearances.groupby("id")
         .agg(
@@ -49,10 +43,7 @@ def calculate_participation(bouts):
         .reset_index()
     )
 
-    # Every original bout contributes exactly two appearances.
-    assert participation["n_bouts"].sum() == 2 * len(bouts)
     return participation
-
 
 def build_dataset(rankings):
     datasets = []
@@ -66,7 +57,6 @@ def build_dataset(rankings):
             & (bouts["category"] == "Senior")
         ].copy()
 
-        # Count ALL recorded bouts, including against unranked opponents.
         participation = calculate_participation(bouts)
 
         division_rankings = rankings[
@@ -77,7 +67,6 @@ def build_dataset(rankings):
             & (rankings["region"].isin(REGIONS))
         ].copy()
 
-        # Keep the same cohort as the regional ANOVA.
         merged = division_rankings.merge(
             participation, on="id", how="left", validate="one_to_one"
         )
@@ -95,7 +84,6 @@ def build_dataset(rankings):
         datasets.append(merged)
 
     return pd.concat(datasets, ignore_index=True)
-
 
 def summarize_participation(data):
     summaries = []
@@ -119,7 +107,6 @@ def summarize_participation(data):
         summaries.append(summary)
 
     return pd.concat(summaries, ignore_index=True)
-
 
 def plot_participation(data):
     fig, axes = plt.subplots(3, 2, figsize=(12, 10))

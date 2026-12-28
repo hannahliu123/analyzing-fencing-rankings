@@ -13,27 +13,12 @@ df = df[
     (df["fie_season"] == "2024/2025")
     & (df["weapon"] == "Sabre")
     & (df["category"] == "Senior")
+    & (df["region"] != "Other")
 ].copy()
-# Remove invalid Vivian Lu profile
-df = df[df["id"] != 61541].copy()
-df = df[df["region"] != "Other"].copy()
 
-# Recalculate common rankings
-df["fie_rank_common"] = (
-    df.groupby("gender")["fie_rank"]
-    .rank(method="min", ascending=True)
-)
-df["pagerank_rank_common"] = (
-    df.groupby("gender")["pagerank_score"]
-    .rank(method="min", ascending=False)
-)
-df["ts_rank_3sigma_common"] = (
-    df.groupby("gender")["ts_score_3sigma"]
-    .rank(method="min", ascending=False)
-)
+# DO NOT recalculate common rankings after removing the "Other" region
 df["pr_rank_diff_common"] = df["fie_rank_common"] - df["pagerank_rank_common"]
 df["ts_rank_diff_common"] = df["fie_rank_common"] - df["ts_rank_3sigma_common"]
-df = df[df["region"] != "Other"].copy()
 
 def run_analysis(data, target_col, title):
     log.append("\n" + "=" * 80)

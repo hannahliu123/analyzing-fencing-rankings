@@ -5,22 +5,22 @@ Mens Sabre - PageRank vs FIE
 
 Region summary:
             region  count       mean        std
-Africa/Middle East     67 -47.164179 158.887572
-          Americas     97 -60.989691 140.410892
-              Asia    204 -17.661765 114.354596
-            Europe    376  42.654255  81.011621
+Africa/Middle East     67 -46.328358 161.411894
+          Americas     97 -61.206186 142.472654
+              Asia    204 -17.137255 115.921754
+            Europe    376  44.207447  82.007184
 
 Welch's ANOVA:
-p-value: 1.406943e-16
+p-value: 1.282508e-16
 
 Games-Howell post-hoc test:
             group1   group2  meandiff        p-adj    lower    upper  reject
-Africa/Middle East Americas  -13.8255 9.396683e-01 -76.5041  48.8531   False
-Africa/Middle East     Asia   29.5024 4.995603e-01 -25.4681  84.4730   False
-Africa/Middle East   Europe   89.8184 1.351338e-04  37.6006 142.0363    True
-          Americas     Asia   43.3279 4.353300e-02   0.8733  85.7826    True
-          Americas   Europe  103.6439 1.304675e-09  64.9039 142.3840    True
-              Asia   Europe   60.3160 6.510373e-10  36.9914  83.6407    True
+Africa/Middle East Americas  -14.8778 9.292736e-01 -78.5265  48.7709   False
+Africa/Middle East     Asia   29.1911 5.220457e-01 -26.6366  85.0188   False
+Africa/Middle East   Europe   90.5358 1.532959e-04  37.4959 143.5757    True
+          Americas     Asia   44.0689 4.275124e-02   1.0005  87.1374    True
+          Americas   Europe  105.4136 1.197532e-09  66.1117 144.7156    True
+              Asia   Europe   61.3447 5.645819e-10  37.7074  84.9821    True
 
 ================================================================================
 Mens Sabre - TrueSkill vs FIE
@@ -28,22 +28,22 @@ Mens Sabre - TrueSkill vs FIE
 
 Region summary:
             region  count       mean        std
-Africa/Middle East     67 -51.656716 186.297380
-          Americas     97 -52.381443 170.863947
-              Asia    204 -24.431373 114.513665
-            Europe    376  35.680851  85.811634
+Africa/Middle East     67 -50.611940 188.919813
+          Americas     97 -52.092784 173.115393
+              Asia    204 -23.705882 116.009180
+            Europe    376  37.417553  86.991087
 
 Welch's ANOVA:
-p-value: 1.041001e-12
+p-value: 9.506273e-13
 
 Games-Howell post-hoc test:
             group1   group2  meandiff        p-adj    lower    upper  reject
-Africa/Middle East Americas   -0.7247 9.999941e-01 -75.1767  73.7273   False
-Africa/Middle East     Asia   27.2253 6.732331e-01 -36.0421  90.4928   False
-Africa/Middle East   Europe   87.3376 1.880603e-03  26.3378 148.3373    True
-          Americas     Asia   27.9501 4.629706e-01 -21.7502  77.6503   False
-          Americas   Europe   88.0623 1.835568e-05  41.3470 134.7776    True
-              Asia   Europe   60.1122 1.222705e-09  36.4649  83.7596    True
+Africa/Middle East Americas   -1.4808 9.999520e-01 -76.9569  73.9952   False
+Africa/Middle East     Asia   26.9061 6.907373e-01 -37.2455  91.0576   False
+Africa/Middle East   Europe   88.0295 2.025570e-03  26.1717 149.8872    True
+          Americas     Asia   28.3869 4.607966e-01 -21.9672  78.7410   False
+          Americas   Europe   89.5103 1.719330e-05  42.1779 136.8427    True
+              Asia   Europe   61.1234 1.063770e-09  37.1635  85.0834    True
 
 ================================================================================
 Womens Sabre - PageRank vs FIE
