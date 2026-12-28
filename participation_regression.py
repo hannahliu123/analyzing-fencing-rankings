@@ -8,7 +8,7 @@ df["log_tournaments"] = np.log(df["n_tournaments"])
 df["log_bouts"] = np.log(df["n_bouts"])
 
 region = "C(region, Treatment(reference='Europe'))"
-rank = "fie_rank_scaled + I(fie_rank_scaled ** 2)"
+rank = "fie_rank_scaled"
 formulas = {
     "M1": region,
     "M2": region + " + log_tournaments",
@@ -51,6 +51,7 @@ for gender in ["Mens", "Womens"]:
                 "ci_upper": ci[1]
             })
 
+            print(f"Observations: {int(model.nobs)}")
             log.append(f"\n{name} | R² = {model.rsquared:.4f}")
             log.append(results[name].to_string(float_format=lambda x: f"{x:.4g}"))
 
