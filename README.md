@@ -36,7 +36,7 @@ Analysis of international fencing rankings using PageRank and TrueSkill ranking 
 
 ### Competitive Participation Analysis
 - `participation_analysis.py` — calculates regional participation statistics and constructs the regression dataset
-- `participation_regression.py` — estimates OLS regressions using tournament participation, bout counts, and FIE rank position with HC3 robust standard errors
+- `participation_regression_basic.py` — estimates OLS regressions using region and tournament count or bout count with HC3 robust standard errors
 
 ## Output
 The `data_analysis/` folder contains summary tables, figures, and analysis outputs used in the paper.
